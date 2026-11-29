@@ -1,5 +1,12 @@
 # Plataforma de Gestão de Eventos e Ingressos💻
 
+## Descrição do Projeto
+Projeto desenvolvido para a disciplina de Banco de Dados, com o objetivo de criar um banco de dados para gerenciar eventos e a venda de ingressos.
+
+O sistema permite cadastrar organizadores, eventos, locais, participantes, lotes de ingressos, pedidos e pagamentos. Também conta com recursos para controlar a disponibilidade de ingressos, registrar alterações nos preços dos lotes e consultar informações por meio de consultas SQL.
+
+**Objetivo:** aplicar na prática os conceitos de modelagem e desenvolvimento de bancos de dados relacionais, utilizando comandos SQL e recursos do MySQL.
+
 ## Integrantes do Grupo
 - Luiz Arthur da Silva Jungers Franco **(RGM: 11261100606)**
 - Vítor Yuji Gunji **(RGM: 11261100679)**
