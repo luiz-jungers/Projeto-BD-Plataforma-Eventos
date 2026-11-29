@@ -1,2 +1,27 @@
-# Projeto-BD-Plataforma-Eventos
-Projeto desenvolvido para a disciplina de Sistemas de Banco de Dados, com o objetivo de criar um banco de dados para gerenciar eventos e a venda de ingressos.
+# Plataforma de Gestão de Eventos e Ingressos💻
+
+## Integrantes do Grupo
+- Luiz Arthur da Silva Jungers Franco **(RGM: 11261100606)**
+- Vítor Yuji Gunji **(RGM: 11261100679)**
+- Renato Monteiro dos Santos Filho **(RGM: 11261106284)**
+
+## Ambiente Utilizado
+- **SGBD:** MySQL 8.0.46
+- **Ferramenta:** MySQL Workbench
+
+## Ordem de Execução dos Scripts
+
+1. **01_ddl_estrutura.sql:** Executa a criação do banco de dados (schema) e de todas as tabelas necessárias para estruturar o projeto.
+
+2. **02_dml_carga.sql:** Realiza a inserção dos dados iniciais nas tabelas, preenchendo o banco de dados com registros necessários para testar e utilizar as funcionalidades desenvolvidas.
+
+3. **03_objetos_prog.sql:** Cria os objetos programáveis do banco de dados, incluindo Views, Functions, Procedures e Triggers, responsáveis por executar operações específicas e automatizar determinados processos.
+
+4. **04_dql_consultas.sql:** Executa as consultas SQL para recuperar e apresentar as informações armazenadas, permitindo visualizar os resultados e relatórios utilizados para analisar os dados do sistema.
+
+## Justificativa dos Índices Criados
+- `idx_evento_data_status`: criado nas colunas `(data_inicio, status)`
+ da tabela `evento` para acelerar buscas de eventos futuros ativos
+ na tela inicial.
+- `idx_pedido_participante`: criado na coluna `id_participante` da
+ tabela `pedido` para otimizar o histórico de compras 
