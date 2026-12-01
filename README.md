@@ -32,3 +32,5 @@ O sistema permite cadastrar organizadores, eventos, locais, participantes, lotes
  na tela inicial.
 - `idx_pedido_participante`: criado na coluna `id_participante` da
  tabela `pedido` para otimizar o histórico de compras 
+
+https://drive.google.com/file/d/1yUxmAyEgepH15HdH3-fcutjzw9SGpxI7/view?usp=sharing
