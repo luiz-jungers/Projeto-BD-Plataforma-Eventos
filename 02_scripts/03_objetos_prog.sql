@@ -10,6 +10,7 @@ USE plataforma_eventos;
 -- DROP FUNCTION IF EXISTS fn_lotacao_percentual_evento;
 -- DROP FUNCTION IF EXISTS fn_total_pedido;
 
+-- Execute o código de uma vez a partir do DELIMITER // até o DELIMITER ; para evitar erros
 DELIMITER //
 -- FUNCTION 1: percentual de ocupacao do evento
 CREATE FUNCTION fn_lotacao_percentual_evento(p_id_evento INT)
