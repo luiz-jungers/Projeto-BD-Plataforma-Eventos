@@ -1,6 +1,6 @@
--- DTL
 USE plataforma_eventos;
 
+-- DTL
 -- TESTE 1
 -- Objetivo: Registrar uma compra completa (pedido, item e pagamento) e confirmar tudo de uma vez. Os dados so ficam permanentes depois do COMMIT.
 SELECT 'T1 estoque antes' AS etapa, qtd_disponivel FROM lote WHERE id_lote = 3;   -- Resultado esperado: 149
