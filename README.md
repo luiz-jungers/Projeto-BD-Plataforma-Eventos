@@ -36,4 +36,4 @@ O sistema permite cadastrar organizadores, eventos, locais, participantes, lotes
 
 Link video Modelagem: https://drive.google.com/file/d/1_qlS_p3BJAOPhDqjgW6CA8Nz6kWawzYj/view
 
-Link vídeo Execução Scripts:
+Link vídeo Execução Scripts: https://drive.google.com/file/d/10q9FC_TtlL-Bsh1KNPMlrtTqfdhOy7Jd/view?usp=sharing
