@@ -1,4 +1,5 @@
 USE plataforma_eventos;
+
 -- DML
 INSERT INTO organizador (nome, tipo, email, telefone) VALUES
 ('Cultura em Cena', 'Pessoa Juridica', 'contato@culturaemcena.com', '1130001001'),
